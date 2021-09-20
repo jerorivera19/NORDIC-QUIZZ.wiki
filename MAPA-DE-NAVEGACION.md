@@ -1,1 +1,1 @@
-<img width="197" alt="REQUERIMIENTOS" src="https://github.com/jerorivera19/NORDIC-QUIZZ/issues/3">
+<img width="197" alt="REQUERIMIENTOS" src="src="https://E:/PROTOTIPOS/REQUERIMIENTOS%20FUNCIONALES.PNG">
