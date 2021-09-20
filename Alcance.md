@@ -13,3 +13,4 @@ Este aplicativo didáctico consta de 3 niveles de juego donde podremos descubrir
 <img width="197" alt="MAS DE NOSOTROS" src="https://user-images.githubusercontent.com/89886539/134050453-28c1def4-ac68-4ccb-846b-d98eb6d0f1db.PNG">
 # PROTOTIPOS SUCIOS
 <img width="196" alt="Inicio" src="https://user-images.githubusercontent.com/89886539/134017413-cb7c5b67-322b-450f-a1b2-da88cef5491a.jpg">
+<img width="196" alt="logo" src="https://user-images.githubusercontent.com/89886539/134017490-3058802f-ad35-4578-ae57-004664103621.png">
