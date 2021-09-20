@@ -1,7 +1,7 @@
 Este aplicativo didáctico consta de 3 niveles de juego donde podremos descubrir las diferentes formas de aprender la mitología nórdica. El primer nivel de juego es una trivia en la cual se presenta una imagen con respuesta de selección múltiple. El segundo nivel de juego trata sobre la imagen de un dios específico acompañado de un texto incompleto el cual deben de rellenar. El tercer nivel de juego trata sobre trazar una línea entre una palabra con su significado correspondiente.
 # PROTOTIPOS DE BAJA FIDELIDAD
 ![](https://github.com/jerorivera19/NORDIC-QUIZZ/issues/1)
-<img width="196" alt="NIVEL 1" src="https://user-images.githubusercontent.com/89886539/134050435-be561cc9-a04a-477d-921e-21406672058b.PNG">
+<img width="170" alt="NIVEL 1" src="https://user-images.githubusercontent.com/89886539/134050435-be561cc9-a04a-477d-921e-21406672058b.PNG">
 <img width="197" alt="NIVEL 2" src="https://user-images.githubusercontent.com/89886539/134050438-0c6abae6-3848-49c9-bba2-2a6d5413a90b.PNG">
 <img width="197" alt="NIVEL 3" src="https://user-images.githubusercontent.com/89886539/134050440-9f5ebcbc-fa02-404f-8457-d5e0df412510.PNG">
 <img width="199" alt="PNATALLA FINAL" src="https://user-images.githubusercontent.com/89886539/134050442-de5d2bf7-42c3-4ed7-a413-2e7ab7f00653.PNG">
