@@ -1,1 +1,1 @@
-<img width="197" alt="CASOS DE USO" src="https://user-images.githubusercontent.com/89886539/134057953-f9d1fcb4-ec55-42ca-af0d-d08dd0bcdb4d.PNG">
+<img width="400" alt="CASOS DE USO" src="https://user-images.githubusercontent.com/89886539/134057953-f9d1fcb4-ec55-42ca-af0d-d08dd0bcdb4d.PNG">
