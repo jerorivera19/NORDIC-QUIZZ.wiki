@@ -1,0 +1,1 @@
+![requeremientos](file:///E:/PROTOTIPOS/REQUERIMIENTOS%20FUNCIONALES.PNG)
