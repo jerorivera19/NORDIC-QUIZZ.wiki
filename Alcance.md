@@ -14,3 +14,8 @@ Este aplicativo didáctico consta de 3 niveles de juego donde podremos descubrir
 # PROTOTIPOS SUCIOS
 <img width="196" alt="Inicio" src="https://user-images.githubusercontent.com/89886539/134017413-cb7c5b67-322b-450f-a1b2-da88cef5491a.jpg">
 <img width="196" alt="logo" src="https://user-images.githubusercontent.com/89886539/134017490-3058802f-ad35-4578-ae57-004664103621.png">
+<img width="196" alt="nivel 1" src="https://user-images.githubusercontent.com/89886539/134017511-ce1e11ee-962c-408c-8e8e-b9a41b1527d6.jpg">
+<img width="196" alt="nivel 2" src="https://user-images.githubusercontent.com/89886539/134017534-bb65c897-96d1-4e60-9af2-03a9860bc888.jpg">
+<img width="196" alt="nivel 3" src="https://user-images.githubusercontent.com/89886539/134017546-a18ccd6e-4bf2-44b8-a220-5f193069710c.jpg">
+<img width="196" alt="pantalla final" src="https://user-images.githubusercontent.com/89886539/134017575-35a30452-0c5b-45be-a30f-38824cedbdde.jpeg">
+<img width="196" alt="pantalla de carga" src="https://user-images.githubusercontent.com/89886539/134017558-9df6b37a-be83-49b1-98e3-b339a8906834.jpg">
