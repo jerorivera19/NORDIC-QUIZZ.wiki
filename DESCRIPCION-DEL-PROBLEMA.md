@@ -1,0 +1,1 @@
+En la Institución Educativa Francisco Antonio Zea los estudiantes del grado 10° tienen dificultades para aprender la temática sobre la mitología nórdica: dioses, mundos, leyendas, mitos, arquitectura y lengua. siendo estos temas conceptuales de muy amplio espectro; el cual en algunos momentos puede confundir al estudiante.
