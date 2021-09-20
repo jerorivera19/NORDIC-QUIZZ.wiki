@@ -1,1 +1,2 @@
 Welcome to the NORDIC-QUIZZ wiki!
+Aplicacion didactica sobre mitologia nordica para aprender mas sobre esta, comprenderla y poder aplicar mejor sus mundos, dioses, mountros e historias facinantes
