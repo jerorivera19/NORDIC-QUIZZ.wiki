@@ -12,5 +12,4 @@ Este aplicativo didáctico consta de 3 niveles de juego donde podremos descubrir
 <img width="197" alt="LOGIN" src="https://user-images.githubusercontent.com/89886539/134050451-fbe4765b-59b0-483b-8f33-ec79b3c0e80c.PNG">
 <img width="197" alt="MAS DE NOSOTROS" src="https://user-images.githubusercontent.com/89886539/134050453-28c1def4-ac68-4ccb-846b-d98eb6d0f1db.PNG">
 # PROTOTIPOS SUCIOS
-![](https://github.com/jerorivera19/NORDIC-QUIZZ/issues/2)
-
+<img width="196" alt="Inicio" src="https://user-images.githubusercontent.com/89886539/134017413-cb7c5b67-322b-450f-a1b2-da88cef5491a.jpg">
